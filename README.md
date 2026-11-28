@@ -1,103 +1,134 @@
 <div align="center">
-<img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
-</div>  
-  
 
-### <div align="center">I'm Krish Bhadwal, A passionate coder and Rom Developer from India</div>  
-  
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,45:111A35,100:00E5FF&height=220&section=header&text=KRISH%20BHADWAL&fontSize=48&fontColor=F4F7FF&fontAlignY=38&desc=Building%20at%20the%20intersection%20of%20software%2C%20security%20%26%20immersive%20tech&descAlignY=59&descSize=14&animation=fadeIn" width="100%" alt="Krish Bhadwal — profile banner" />
 
-- 🌱 I’m currently learning Devops and its applications  
-  
+<a href="https://github.com/KRISHBHADWAL"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Software+Engineer+%7C+Cybersecurity+Enthusiast;AR%2FVR+%26+Immersive+Experience+Builder;Android+%2F+Custom+ROM+Enthusiast;Curious+builder.+Lifelong+learner." alt="Typing introduction" /></a>
 
-- 💬 Ask me about anything related to C , C++ , Rom Developing stuff , Web Development stuff.
+<a href="https://www.linkedin.com/in/krish-bhadwal-34ba67202/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:krish.bhadwal@gmail.com"><img src="https://img.shields.io/badge/Email-say_hello-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a> <a href="https://github.com/KRISHBHADWAL?tab=repositories"><img src="https://img.shields.io/badge/Explore-my_repositories-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 
-- I used to maintain Custom Roms For Bitra.
-  
+<img src="https://komarev.com/ghpvc/?username=KRISHBHADWAL&style=flat-square&color=00E5FF&label=PROFILE+VIEWS" alt="Profile views"/>
 
-- ⚡ Fun fact: I use tabs over spaces  
-  
-
-<br/>  
-
-
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
-
-
-
-### Frontend  
-<div align="center">    
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
 </div>
 
-</td><td valign="top" width="33%">
+---
 
+## `whoami`
 
+Hey, I'm **Krish Bhadwal** — a computer science graduate, cybersecurity postgraduate, and hands-on builder who enjoys figuring out how things work, breaking them (responsibly), and creating something better.
 
-### Backend  
-<div align="center">  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.php.net/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/php-original.svg" alt="PHP" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.cprogramming.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/c-original.svg" alt="C" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.cplusplus.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" alt="C++" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://docs.microsoft.com/en-us/powershell/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/powershell.png" alt="PowerShell" height="50" /></a>  
+My interests span **cybersecurity, software engineering, Android internals, and immersive AR/VR experiences**. I like moving between layers of the stack: from Python scripts and web applications to Linux environments, mobile systems, and interactive 3D worlds.
+
+Currently based in **Ireland** and continually exploring the space where secure systems meet thoughtful product engineering.
+
+```bash
+krish@github:~$ cat /etc/identity
+> Engineer at heart
+> Security-minded by curiosity
+> Builder by habit
+> Always learning
+```
+
+## `featured_work`
+
+A few projects and areas that represent the kind of work I enjoy.
+
+| Project | What it is |
+|:--|:--|
+| 🥽 **Immersive Ventures** | AR/VR campus walkthrough and destination-exploration concept. Built around Unity, Unreal Engine, Blender, and interactive 3D experiences, including a campus-tour prototype for MIET. |
+| ⚡ **Sonic Downloader** | A practical downloader project with a cyberpunk-inspired interface, polished feedback, and a focus on giving a useful utility its own personality. |
+| 📱 **Android & Custom ROM Development** | Exploring Android internals, AOSP, device configuration, system behaviour, and open-source mobile software. |
+| 🧭 **Indoor Navigation & Applications** | Application concepts connecting software to real-world workflows, including navigation, web applications, and data-backed experiences. |
+
+Explore my [repositories](https://github.com/KRISHBHADWAL?tab=repositories) for source code, experiments, and work in progress.
+
+## `the_toolkit`
+
+Tools and technologies I have worked with across projects, coursework, and experimentation.
+
+<div align="center">
+
+**Languages & Application Development**
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,dart,html,css,django,flutter,tailwind,mysql&theme=dark&perline=11" alt="Languages and application development tools"/>
+
+**Cybersecurity, Systems & Cloud**
+
+<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,arch,git,github,bash,aws,docker,powershell&theme=dark&perline=10" alt="Systems and cloud tools"/>
+
+**Immersive & Creative Technology**
+
+<img src="https://skillicons.dev/icons?i=unity,unreal,blender&theme=dark" alt="Immersive technology tools"/>
+
 </div>
 
-</td><td valign="top" width="33%">
+| Area | Technologies & interests |
+|:--|:--|
+| **Security** | Network security, penetration-testing labs, digital forensics, eDiscovery, Wireshark, Nmap, and security tooling |
+| **Development** | Python, C/C++, JavaScript, Django, Flutter, REST APIs, SQL |
+| **Systems** | Linux, Android, AOSP / custom ROMs, ADB, Git |
+| **Cloud & data** | AWS fundamentals, TensorFlow, Streamlit, data annotation and quality assurance |
+| **XR & 3D** | Unity, Unreal Engine, Blender, Oculus / Meta Quest workflows |
 
+## `experience_and_community`
 
+I value the people side of technology as much as the technical work — sharing what I learn, helping others get unstuck, and creating spaces where people can experiment.
 
-### DevOps  
-<div align="center">  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.cplusplus.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" alt="C++" height="50" /></a>  
-<a href="https://www.cprogramming.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/c-original.svg" alt="C" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<a href="https://www.php.net/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/php-original.svg" alt="PHP" height="50" /></a>  
-<a href="https://www.android.com/intl/en_in/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/android-original-wordmark.svg" alt="Android" height="50" /></a>  
+- **Topmate — Consultant** · Guided 100+ students on certifications, LinkedIn optimisation, and resume building.
+- **Microsoft Learn Student Ambassador — Beta** · Hosted a GitHub and VS Code workshop with 150+ registrations.
+- **Webmaster — Teaching Learning Centre, MIET** · Contributed to the academic technology community.
+- **Software Project Engineer Intern — MIET** · Worked on an AR/VR immersive campus experience.
+- **Project Intern — Solitaire Infosys** · Worked across Python, databases, and web development.
+- **Data Annotation & Structuring — Vir Innovations** · Supported annotation, labelling, structuring, and quality checks.
+
+## `milestones`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/IEEE%20YESIST12-Grand%20Finalist%202024-0A66C2?style=for-the-badge" alt="IEEE YESIST12 Grand Finals 2024"/>
+<img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Cloud Practitioner"/>
+<img src="https://img.shields.io/badge/Startup%20Showcase-UDAY%20Startup%20Festival-7C3AED?style=for-the-badge" alt="UDAY Startup Festival"/>
+<img src="https://img.shields.io/badge/Conference-NGCCIS%202023-0F766E?style=for-the-badge" alt="NGCCIS 2023"/>
+
 </div>
 
-</td></tr></table>  
+- Qualified for the **IEEE YESIST12 Hackathon Grand Finals 2024**.
+- Certified **AWS Cloud Practitioner**.
+- Showcased an immersive technology project at the **UDAY Startup Festival**.
+- Attended the **2nd International Conference on Next Generation Computing and Information Systems (2023)**.
 
-<br/>  
+## `github_activity`
 
+<div align="center">
 
-## Connect with me  
-<a href="https://github.com/KRISHBHADWAL" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/krish-bhadwal-34ba67202" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.facebook.com/krish.bhadwal" target="_blank">
-<img src=https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white alt=facebook style="margin-bottom: 5px;" />
-</a>  
-  
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=KRISHBHADWAL&show_icons=true&hide_border=true&bg_color=0B1020&title_color=00E5FF&icon_color=7C3AED&text_color=CBD5E1&rank_icon=github" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KRISHBHADWAL&layout=compact&hide_border=true&bg_color=0B1020&title_color=00E5FF&text_color=CBD5E1" alt="Most used languages"/>
 
-<br/>  
-<br/>  
+<img src="https://streak-stats.demolab.com?user=KRISHBHADWAL&hide_border=true&background=0B1020&ring=00E5FF&fire=7C3AED&currStreakLabel=00E5FF&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" alt="GitHub contribution streak"/>
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KRISHBHADWAL&bg_color=0B1020&color=CBD5E1&line=00E5FF&point=7C3AED&area=true&hide_border=true" width="98%" alt="GitHub contribution activity graph"/>
 
+</div>
 
-<br/>  
+## `beyond_the_terminal`
 
-<div align="left">
-            <a href="https://paypal.me/@sonickrish" target="_blank" style="display: inline-block;">
-                <img
-                    src="https://img.shields.io/badge/Donate-PayPal-blue.svg?style=flat-square&logo=paypal" 
-                    align="left"
-                />
-            </a></div>
-<br />
+- 🌌 Immersive worlds, spatial computing, and the future of human-computer interaction.
+- 🐧 Linux, Android internals, and understanding systems by experimenting with them.
+- 🛡️ Cybersecurity, digital forensics, and learning how to build more resilient technology.
+- 🌍 Exploring new places, cultures, and languages — currently learning Bulgarian, one small step at a time.
+- 🤝 Helping students find their footing in tech and make their next opportunity count.
 
-----
+## `find_me`
 
+<div align="center">
+
+<a href="https://www.linkedin.com/in/krish-bhadwal-34ba67202/"><img src="https://img.shields.io/badge/LinkedIn-Krish%20Bhadwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/KRISHBHADWAL"><img src="https://img.shields.io/badge/GitHub-KRISHBHADWAL-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.facebook.com/krish.bhadwal"><img src="https://img.shields.io/badge/Facebook-connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+
+**Have an interesting idea, collaboration, or just want to talk tech? Let’s connect.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,55:111A35,100:080B16&height=110&section=footer" width="100%" alt="Footer wave"/>
+
+<sub>Designed with curiosity, caffeine, and a terminal window. · © Krish Bhadwal</sub>
+
+</div>
