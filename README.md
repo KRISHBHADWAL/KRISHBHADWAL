@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,45:111A35,100:00E5FF&height=220&section=header&text=KRISH%20BHADWAL&fontSize=48&fontColor=F4F7FF&fontAlignY=38&desc=Building%20at%20the%20intersection%20of%20software%2C%20security%20%26%20immersive%20tech&descAlignY=59&descSize=14&animation=fadeIn" width="100%" alt="Krish Bhadwal — profile banner" />
+<img src="https://raw.githubusercontent.com/KRISHBHADWAL/KRISHBHADWAL/main/assets/profile-banner.svg" width="100%" alt="Krish Bhadwal — profile banner" />
 
 <a href="https://github.com/KRISHBHADWAL"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Software+Engineer+%7C+Cybersecurity+Enthusiast;AR%2FVR+%26+Immersive+Experience+Builder;Android+%2F+Custom+ROM+Enthusiast;Curious+builder.+Lifelong+learner." alt="Typing introduction" /></a>
 
