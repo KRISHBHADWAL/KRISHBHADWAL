@@ -14,7 +14,7 @@
 
 ## `whoami`
 
-Hey, I'm **Krish Bhadwal** — a computer science graduate, cybersecurity postgraduate, and hands-on builder who enjoys figuring out how things work, breaking them (responsibly), and creating something better.
+Hey, I'm **Krish Bhadwal**, a computer science graduate, cybersecurity postgraduate, and hands-on builder who enjoys figuring out how things work, breaking them (responsibly), and creating something better.
 
 My interests span **cybersecurity, software engineering, Android internals, and immersive AR/VR experiences**. I like moving between layers of the stack: from Python scripts and web applications to Linux environments, mobile systems, and interactive 3D worlds.
 
