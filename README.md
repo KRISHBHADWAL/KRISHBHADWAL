@@ -134,7 +134,6 @@ I value the people side of technology as much as the technical work — sharing 
 - 🐧 Linux, Android internals, and understanding systems by experimenting with them.
 - 🛡️ Cybersecurity, digital forensics, and learning how to build more resilient technology.
 - 🌍 Exploring new places, cultures, and languages — currently learning Bulgarian, one small step at a time.
-- 🤝 Helping students find their footing in tech and make their next opportunity count.
 
 ## `find_me`
 
