@@ -11,7 +11,7 @@
 
 - 💬 Ask me about anything related to C , C++ , Rom Developing stuff , Web Development stuff.
 
-- I am currently maintaining Custom Roms For Bitra.
+- I used to maintain Custom Roms For Bitra.
   
 
 - ⚡ Fun fact: I use tabs over spaces  
