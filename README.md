@@ -41,6 +41,27 @@ A few projects and areas that represent the kind of work I enjoy.
 
 Explore my [repositories](https://github.com/KRISHBHADWAL?tab=repositories) for source code, experiments, and work in progress.
 
+## `research`
+
+### 🛡️ Email Phishing Detection — MSc Research Practicum
+
+**A Comparative Analysis of Machine Learning, Deep Learning and Transformer-Based Models for Email Phishing Detection.**
+
+An end-to-end research and benchmarking pipeline comparing **18 models** across classical machine learning, deep learning, and transformer architectures to evaluate how different approaches identify phishing emails.
+
+- **Classical ML:** 9 models using TF-IDF features, including Logistic Regression, Naive Bayes, SVM, Random Forest, XGBoost, LightGBM and CatBoost.
+- **Deep learning:** Feed-Forward Neural Network (FNN) and Bidirectional LSTM (BiLSTM).
+- **Transformers:** BERT, DistilBERT, RoBERTa, ALBERT, ELECTRA, XLNet and DeBERTa.
+- **Evaluation:** Precision, recall, F1, inference latency, McNemar's statistical testing, character-level adversarial robustness and LIME explainability.
+
+**Reported experiment highlights:** BERT achieved the highest F1 among the evaluated models (0.9880); the strongest classical ML model was SGD Classifier (0.9843), and the FNN scored 0.9820. These are results reported by the repository's experiment outputs, not a claim of universal model performance.
+
+<div align="center">
+
+<a href="https://github.com/KRISHBHADWAL/Email_Phishing_Detection"><img src="https://img.shields.io/badge/Research-View%20Repository-00A6C8?style=for-the-badge&logo=github&logoColor=white" alt="View research repository"/></a>
+
+</div>
+
 ## `the_toolkit`
 
 Tools and technologies I have worked with across projects, coursework, and experimentation.
@@ -73,8 +94,6 @@ Tools and technologies I have worked with across projects, coursework, and exper
 
 I value the people side of technology as much as the technical work — sharing what I learn, helping others get unstuck, and creating spaces where people can experiment.
 
-- **Topmate — Consultant** · Guided 100+ students on certifications, LinkedIn optimisation, and resume building.
-- **Microsoft Learn Student Ambassador — Beta** · Hosted a GitHub and VS Code workshop with 150+ registrations.
 - **Webmaster — Teaching Learning Centre, MIET** · Contributed to the academic technology community.
 - **Software Project Engineer Intern — MIET** · Worked on an AR/VR immersive campus experience.
 - **Project Intern — Solitaire Infosys** · Worked across Python, databases, and web development.
