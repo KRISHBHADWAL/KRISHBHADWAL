@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Sonic Downloader</title>
+  <rect width="32" height="32" rx="7" fill="#171438"/>
+  <path fill="#9d79ef" d="M5 20h3v4h16v-4h3v7H5z"/>
+  <path fill="#60f4e4" d="M14 5h5v9h5v2h-2v2h-2v2h-2v2h-4v-2h-2v-2h-2v-2H8v-2h6z"/>
+  <path fill="#fff4b1" d="M23 4h2v2h2v2h-2v2h-2V8h-2V6h2z"/>
+</svg>
