@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges">
+<title>DeepFake Sentinel</title>
+<rect width="32" height="32" rx="7" fill="#171438"/>
+<path fill="none" stroke="#60f4e4" stroke-width="2" d="M5 12V5h7m8 0h7v7m0 8v7h-7m-8 0H5v-7"/>
+<path fill="#b09bff" d="M12 9h8v2h3v10h-3v3h-8v-3H9V11h3z"/>
+<path fill="#171438" d="M12 14h2v2h-2zm6 0h2v2h-2zm-4 5h4v2h-4z"/>
+<path fill="#ff8988" opacity=".85" d="M4 17h24v1H4z"/>
+</svg>
