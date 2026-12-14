@@ -1,46 +1,121 @@
+<!-- Profile README | Krish Bhadwal | All artwork is hosted in this repository. -->
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/profile-mobile.svg">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Krish Bhadwal · Cybersecurity, AI and software engineering">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Krish Bhadwal — Cybersecurity, AI and software engineering">
 </picture>
 
+<h1 align="center">Build. Break. Understand. Improve.</h1>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/krish-bhadwal-34ba67202/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:krish.bhadwal@gmail.com"><strong>Email</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/KRISHBHADWAL?tab=repositories"><strong>All repositories</strong></a>
+  <strong>Cybersecurity × Applied AI × Software Engineering</strong><br>
+  Computer science graduate · Based in Ireland · Open to graduate opportunities
 </p>
 
-I'm **Krish**, a computer science graduate based in **Ireland**. I study how machine learning can catch phishing emails and build software for Windows and Android. I'm looking for graduate roles in cybersecurity, AI and software engineering.
+<p align="center">
+  <a href="https://www.linkedin.com/in/krish-bhadwal-34ba67202/"><strong>LinkedIn</strong></a> &nbsp; / &nbsp;
+  <a href="mailto:krish.bhadwal@gmail.com"><strong>Contact</strong></a> &nbsp; / &nbsp;
+  <a href="https://github.com/KRISHBHADWAL?tab=repositories"><strong>Explore repositories ↗</strong></a>
+</p>
 
-## <img src="./assets/inbox.svg" width="28" alt="" align="absmiddle"> &nbsp; [Email phishing detection](https://github.com/KRISHBHADWAL/Email_Phishing_Detection)
+---
 
-**What happens when a phishing email is full of typos?** For my MSc research, I evaluated 18 models, from traditional classifiers to transformers, and tested how well selected models handled misspellings.
+I’m **Krish**, a computer science graduate with a background in data annotation, cybersecurity research and software development. I enjoy investigating how systems behave, testing their limits and turning experiments into usable tools. My projects range from phishing and synthetic-media detection to desktop applications and Android systems.
 
-In my [notebook experiment](https://github.com/KRISHBHADWAL/Email_Phishing_Detection/blob/main/phishing_model_validation_v2.ipynb), BERT's macro F1 dropped from **0.9880** to **0.9710** when I introduced typos into the test emails.
+## ⚡ Project spotlight
 
-[Explore the benchmark](https://github.com/KRISHBHADWAL/Email_Phishing_Detection#recorded-benchmark-results) · [See all 18 results](https://github.com/KRISHBHADWAL/Email_Phishing_Detection/blob/main/output/all_results.json)
+### 01 / AI & security research
 
-## <img src="./assets/download.svg" width="28" alt="" align="absmiddle"> &nbsp; [Sonic Downloader](https://github.com/KRISHBHADWAL/sonic-downloader)
+#### <img src="./assets/inbox.svg" width="28" alt="" align="absmiddle"> &nbsp; [Email Phishing Detection](https://github.com/KRISHBHADWAL/Email_Phishing_Detection)
 
-I'm building a local download manager that lets you queue a playlist, convert files with FFmpeg and search your library. The Windows app and browser share a React interface and Express API. The desktop app uses Electron for native features like the Save As dialog.
+`RESEARCH` · `NLP` · `CYBERSECURITY`
 
-[Windows & web](https://github.com/KRISHBHADWAL/sonic-downloader/tree/master) · [Native Android app](https://github.com/KRISHBHADWAL/sonic-downloader/tree/android/standalone-app)
+My MSc research project benchmarks **18 models** across classical machine learning, neural networks and transformers. It explores the trade-off between detection accuracy, inference latency, robustness to character-level perturbations and explainability using LIME.
 
-## Other projects
+| Model | Macro F1 | Inference latency |
+| :--- | ---: | ---: |
+| BERT | **0.9880** | 4.39 ms/email |
+| SGD Classifier | 0.9843 | **0.05 ms/email** |
+| Feed-forward neural network | 0.9820 | 0.095 ms/email |
 
-- **[Immerse.vr](https://github.com/KRISHBHADWAL/Immerse.vr)** — I helped build and test a virtual walkthrough of the MIET campus in Jammu. We showcased the prototype at the UDAY Startup Festival.
-- **[Realme GT Neo2](https://github.com/KRISHBHADWAL/device_realme_bitra)** — I explore Android device configuration and custom ROMs for the GT Neo2, codenamed `bitra`.
-- **[Banking simulator](https://github.com/KRISHBHADWAL/Banking-System-Sim)** — A Django app with transaction histories and scheduled monthly interest calculations using Celery.
+These are recorded experimental results, not guarantees of real-world detection performance.
+
+[Research pipeline →](https://github.com/KRISHBHADWAL/Email_Phishing_Detection) · [Evaluation notebook →](https://github.com/KRISHBHADWAL/Email_Phishing_Detection/blob/main/phishing_model_validation_v2.ipynb) · [Full benchmark →](https://github.com/KRISHBHADWAL/Email_Phishing_Detection/blob/main/output/all_results.json)
+
+#### <img src="./assets/sentinel.svg" width="28" alt="" align="absmiddle"> &nbsp; [DeepFake Sentinel](https://github.com/KRISHBHADWAL/DeepFake-Sentinel)
+
+`COMPUTER VISION` · `DIGITAL TRUST` · `LOCAL INFERENCE`
+
+A local image and video analyzer for signs of face manipulation. Combines **MTCNN** face detection with **EfficientNetV2-S** classification, CPU/CUDA inference, frame-level review and exportable JSON reports.
+
+- Training and validation pipeline groups face crops by source video to reduce split leakage.
+- Local web interface and API support inspecting detections and video samples.
+- A trained checkpoint is required; model weights and datasets are not included. Scores are investigative signals, not proof of authenticity.
+
+[Explore the analyzer & training pipeline →](https://github.com/KRISHBHADWAL/DeepFake-Sentinel)
+
+### 02 / Software & systems engineering
+
+#### <img src="./assets/download.svg" width="28" alt="" align="absmiddle"> &nbsp; [SONIC Downloader](https://github.com/KRISHBHADWAL/sonic-downloader)
+
+`ACTIVE DEVELOPMENT` · `WINDOWS` · `ANDROID`
+
+A local-first download manager with batch queues, playlist imports, native Save As dialogs, format conversion and a searchable file library. The Windows application uses **Electron, React, Express, yt-dlp and FFmpeg**; a separate native Android variant is developed independently.
+
+[Windows & web →](https://github.com/KRISHBHADWAL/sonic-downloader/tree/master) · [Android →](https://github.com/KRISHBHADWAL/sonic-downloader/tree/android/standalone-app) · [CI →](https://github.com/KRISHBHADWAL/sonic-downloader/actions)
+
+A public Windows installer is planned, not currently offered.
+
+#### <img src="./assets/brownie.svg" width="28" alt="" align="absmiddle"> &nbsp; [Chocolate Brownie](https://github.com/KRISHBHADWAL/Sonic_Switch_2_Windows)
+
+`EXPERIMENTAL FORK` · `C++` · `WINDOWS x64`
+
+An independent Windows-focused fork of **[Lichii by zortos293](https://github.com/zortos293/Lichii)**, exploring Switch 2 emulation compatibility, build automation, regression testing and performance. The Sonic development branch is used for experimentation and upstream integration; Chocolate Brownie is the intended stable baseline.
+
+[Stable-target branch →](https://github.com/KRISHBHADWAL/Sonic_Switch_2_Windows/tree/chocolate-brownie) · [Experimental branch →](https://github.com/KRISHBHADWAL/Sonic_Switch_2_Windows/tree/sonic-switch-2) · [Windows CI →](https://github.com/KRISHBHADWAL/Sonic_Switch_2_Windows/actions)
+
+Initial Windows compilation and automated regression tests are documented as passing. Gameplay and performance remain unvalidated; no stable release is claimed. Full credit to Lichii, Eglantine, Eden, yuzu, Sudachi and their contributors.
+
+## 🧩 More from my workshop
+
+| Project | What it explores |
+| :--- | :--- |
+| [Immerse.vr](https://github.com/KRISHBHADWAL/Immerse.vr) | Collaborative AR/VR campus walkthrough prototype for MIET, showcased at the UDAY Startup Festival. |
+| [Realme GT Neo2 device tree](https://github.com/KRISHBHADWAL/device_realme_bitra) | Android device configuration and custom ROM development for `bitra`. |
+| [Realme SM8250 kernel](https://github.com/KRISHBHADWAL/android_kernel_realme_sm8250) | Android kernel source tree and platform-level exploration. |
+| [Banking System Simulator](https://github.com/KRISHBHADWAL/Banking-System-Sim) | Django banking concept with transaction history, account types and scheduled interest calculations. |
+| [Railway Manager](https://github.com/KRISHBHADWAL/Railway_Manager) | C++ object-oriented railway scheduling and ticket management project. |
+
+## 🛠️ Technical toolkit
+
+| Domain | Tools and concepts |
+| :--- | :--- |
+| **AI & ML** | Python, PyTorch, scikit-learn, Transformers, NLP, computer vision, model evaluation, LIME |
+| **Security** | Phishing analysis, network security coursework, digital forensics, ethical hacking labs |
+| **Application development** | JavaScript, React, Node.js, Express, Electron, Django, C++ |
+| **Systems & tooling** | Linux, Windows, Android, Git, GitHub Actions, FFmpeg |
+| **Cloud & data** | AWS, Google Cloud, SQL, data annotation and quality assurance |
+
+## 🎓 Experience & milestones
+
+- **Vir Innovations** — Data annotation, dataset structuring and quality assurance.
+- **MIET** — Software project internship on Immerse.vr and webmaster for the Teaching Learning Centre.
+- **Solitaire Infosys** — Python, Django and database project internship.
+- **IEEE YESIST12 2024** — Qualified for the Hackathon Grand Finals.
+- **AWS Certified Cloud Practitioner** — Earned the credential.
+- **Google Cloud Readiness** — Completed the Data Analyst track.
 
 <details>
-<summary><strong>Experience &amp; milestones</strong></summary>
+<summary><strong>What I’m focusing on next</strong></summary>
 
-- At **Vir Innovations**, I labelled and structured datasets and checked annotation quality.
-- At **MIET**, I worked on Immerse.vr as a software project intern and served as webmaster for the Teaching Learning Centre.
-- At **Solitaire Infosys**, I worked with Python, Django and databases.
-- I qualified for the **2024 IEEE YESIST12 Hackathon Grand Finals** and earned the **AWS Certified Cloud Practitioner** credential.
+- Robust and explainable AI for security applications.
+- Reliable local-first software, automated testing and platform-specific engineering.
+- Graduate cybersecurity, AI/ML and software engineering opportunities.
 
 </details>
 
 ---
 
-**Здравей!** That's “hello” in Bulgarian. I'm learning it one word at a time.
+<p align="center">
+  <strong>Curiosity drives the work. Evidence drives the decisions.</strong><br>
+  <sub>Здравей! · Learning Bulgarian, one word at a time.</sub>
+</p>
