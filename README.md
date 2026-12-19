@@ -1,35 +1,48 @@
-<!-- Profile README | Krish Bhadwal | All artwork is hosted in this repository. -->
+<!-- Original pixel art lives in assets/. Activity cards use public GitHub data. -->
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/profile-mobile.svg">
   <img src="./assets/profile-banner.svg" width="100%" alt="Krish Bhadwal — Cybersecurity, AI and software engineering">
 </picture>
 
-<h1 align="center">Build. Break. Understand. Improve.</h1>
-
 <p align="center">
-  <strong>Cybersecurity × Applied AI × Software Engineering</strong><br>
-  Computer science graduate · Based in Ireland · Open to graduate opportunities
+  <strong>I'm Krish, a computer science graduate based in Ireland.</strong><br>
+  I build tools that flag suspicious emails, inspect video frames and manage downloads locally.<br>
+  <sub>Open to graduate roles in cybersecurity, applied AI and software engineering.</sub>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/krish-bhadwal-34ba67202/"><strong>LinkedIn</strong></a> &nbsp; / &nbsp;
-  <a href="mailto:krish.bhadwal@gmail.com"><strong>Contact</strong></a> &nbsp; / &nbsp;
-  <a href="https://github.com/KRISHBHADWAL?tab=repositories"><strong>Explore repositories ↗</strong></a>
+  <a href="#security-and-ai"><strong>Security &amp; AI</strong></a> &nbsp;·&nbsp;
+  <a href="#software-and-systems"><strong>Software &amp; systems</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/krish-bhadwal-34ba67202/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:krish.bhadwal@gmail.com"><strong>Email</strong></a>
 </p>
 
----
+<a name="github-activity"></a>
+<img src="./assets/activity.svg" width="100%" alt="GitHub activity">
 
-I’m **Krish**, a computer science graduate with a background in data annotation, cybersecurity research and software development. I enjoy investigating how systems behave, testing their limits and turning experiments into usable tools. My projects range from phishing and synthetic-media detection to desktop applications and Android systems.
+<p align="center">
+  <a href="https://github.com/search?q=author%3AKRISHBHADWAL&amp;type=commits"><img width="380" src="https://github-stats-extended.vercel.app/api?username=KRISHBHADWAL&amp;include_all_commits=true&amp;show_icons=true&amp;hide_rank=true&amp;card_width=380&amp;custom_title=Public%20activity&amp;bg_color=110F2A&amp;title_color=FFB586&amp;icon_color=FF80AE&amp;text_color=EDE9FF&amp;border_color=483467&amp;border_radius=12&amp;hide=contribs&amp;show=prs_merged&amp;number_format=long" alt="Public activity — all-time commits, pull requests, merged pull requests, issues and stars"></a>
+  <a href="https://github.com/KRISHBHADWAL?tab=repositories"><img width="380" src="https://github-stats-extended.vercel.app/api/top-langs/?username=KRISHBHADWAL&amp;layout=compact&amp;langs_count=8&amp;card_width=380&amp;custom_title=Repository%20languages&amp;bg_color=110F2A&amp;title_color=FFB586&amp;text_color=EDE9FF&amp;border_color=483467&amp;border_radius=12" alt="Language breakdown across my public, non-forked repositories"></a>
+</p>
 
-## ⚡ Project spotlight
+<p align="center">
+  <a href="https://github.com/KRISHBHADWAL#js-contribution-activity"><img width="495" src="https://streak-stats.demolab.com/?user=KRISHBHADWAL&amp;background=110F2A&amp;border=483467&amp;stroke=483467&amp;ring=FF80AE&amp;fire=FFB586&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=FFB586&amp;sideLabels=F2E9FF&amp;dates=C9B9EE&amp;border_radius=12" alt="Total GitHub contributions, current streak and longest streak"></a>
+</p>
 
-### 01 / AI & security research
+<p align="center">
+  <a href="https://github.com/search?q=author%3AKRISHBHADWAL&amp;type=commits">Browse commits</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=author%3AKRISHBHADWAL+is%3Apr+is%3Apublic&amp;type=pullrequests">Pull requests</a> &nbsp;·&nbsp;
+  <a href="https://github.com/KRISHBHADWAL?tab=repositories">All repositories</a>
+</p>
 
-#### <img src="./assets/inbox.svg" width="28" alt="" align="absmiddle"> &nbsp; [Email Phishing Detection](https://github.com/KRISHBHADWAL/Email_Phishing_Detection)
+## Security and AI
 
-`RESEARCH` · `NLP` · `CYBERSECURITY`
+### <img src="./assets/inbox.svg" width="28" alt="" align="absmiddle"> &nbsp; [Email Phishing Detection](https://github.com/KRISHBHADWAL/Email_Phishing_Detection)
 
-My MSc research project benchmarks **18 models** across classical machine learning, neural networks and transformers. It explores the trade-off between detection accuracy, inference latency, robustness to character-level perturbations and explainability using LIME.
+**How much speed would I trade for a slightly better phishing detector?** In my MSc research, I compared 18 models. BERT scored highest on macro F1, while the SGD classifier came within 0.0037. The benchmark lists 0.05 ms per email for SGD and 4.39 ms for BERT.
+
+<details>
+<summary><strong>Compare three models and inspect the experiment</strong></summary>
 
 | Model | Macro F1 | Inference latency |
 | :--- | ---: | ---: |
@@ -37,45 +50,44 @@ My MSc research project benchmarks **18 models** across classical machine learni
 | SGD Classifier | 0.9843 | **0.05 ms/email** |
 | Feed-forward neural network | 0.9820 | 0.095 ms/email |
 
-These are recorded experimental results, not guarantees of real-world detection performance.
+I also tested how character edits affected predictions and used LIME to see which words influenced each decision. The results file lists the same 0.05 ms latency for all nine classical models, so I’d remeasure them on the target hardware before choosing one.
 
 [Research pipeline →](https://github.com/KRISHBHADWAL/Email_Phishing_Detection) · [Evaluation notebook →](https://github.com/KRISHBHADWAL/Email_Phishing_Detection/blob/main/phishing_model_validation_v2.ipynb) · [Full benchmark →](https://github.com/KRISHBHADWAL/Email_Phishing_Detection/blob/main/output/all_results.json)
 
-#### <img src="./assets/sentinel.svg" width="28" alt="" align="absmiddle"> &nbsp; [DeepFake Sentinel](https://github.com/KRISHBHADWAL/DeepFake-Sentinel)
+</details>
 
-`COMPUTER VISION` · `DIGITAL TRUST` · `LOCAL INFERENCE`
+### <img src="./assets/sentinel.svg" width="28" alt="" align="absmiddle"> &nbsp; [DeepFake Sentinel](https://github.com/KRISHBHADWAL/DeepFake-Sentinel)
 
-A local image and video analyzer for signs of face manipulation. Combines **MTCNN** face detection with **EfficientNetV2-S** classification, CPU/CUDA inference, frame-level review and exportable JSON reports.
+Pick a video frame, inspect the detected faces and export the scores as JSON. My local analyzer uses **MTCNN** to find faces and **EfficientNetV2-S** to flag possible manipulation. A high score is a reason to look closer.
 
-- Training and validation pipeline groups face crops by source video to reduce split leakage.
-- Local web interface and API support inspecting detections and video samples.
-- A trained checkpoint is required; model weights and datasets are not included. Scores are investigative signals, not proof of authenticity.
+<details>
+<summary><strong>How I evaluate the model</strong></summary>
 
-[Explore the analyzer & training pipeline →](https://github.com/KRISHBHADWAL/DeepFake-Sentinel)
+I keep face crops from the same source video together, so frames from one clip cannot appear in both training and validation. The web interface and API support CPU and CUDA inference. Running the analyzer requires a trained checkpoint. Weights and datasets are excluded from the repository.
 
-### 02 / Software & systems engineering
+[Explore the training pipeline →](https://github.com/KRISHBHADWAL/DeepFake-Sentinel)
 
-#### <img src="./assets/download.svg" width="28" alt="" align="absmiddle"> &nbsp; [SONIC Downloader](https://github.com/KRISHBHADWAL/sonic-downloader)
+</details>
 
-`ACTIVE DEVELOPMENT` · `WINDOWS` · `ANDROID`
+## Software and systems
 
-A local-first download manager with batch queues, playlist imports, native Save As dialogs, format conversion and a searchable file library. The Windows application uses **Electron, React, Express, yt-dlp and FFmpeg**; a separate native Android variant is developed independently.
+### <img src="./assets/download.svg" width="28" alt="" align="absmiddle"> &nbsp; [SONIC Downloader](https://github.com/KRISHBHADWAL/sonic-downloader)
+
+Queue a playlist, convert formats and find the finished files in a searchable local library. I’m building the Windows app with **Electron, React, Express, yt-dlp and FFmpeg**. The native Android app has its own branch.
 
 [Windows & web →](https://github.com/KRISHBHADWAL/sonic-downloader/tree/master) · [Android →](https://github.com/KRISHBHADWAL/sonic-downloader/tree/android/standalone-app) · [CI →](https://github.com/KRISHBHADWAL/sonic-downloader/actions)
 
-A public Windows installer is planned, not currently offered.
+A public Windows installer is planned.
 
-#### <img src="./assets/brownie.svg" width="28" alt="" align="absmiddle"> &nbsp; [Chocolate Brownie](https://github.com/KRISHBHADWAL/Sonic_Switch_2_Windows)
+### <img src="./assets/brownie.svg" width="28" alt="" align="absmiddle"> &nbsp; [Chocolate Brownie](https://github.com/KRISHBHADWAL/Sonic_Switch_2_Windows)
 
-`EXPERIMENTAL FORK` · `C++` · `WINDOWS x64`
-
-An independent Windows-focused fork of **[Lichii by zortos293](https://github.com/zortos293/Lichii)**, exploring Switch 2 emulation compatibility, build automation, regression testing and performance. The Sonic development branch is used for experimentation and upstream integration; Chocolate Brownie is the intended stable baseline.
+I maintain a Windows x64 fork of **[Lichii by zortos293](https://github.com/zortos293/Lichii)**. I use the Sonic branch to integrate upstream changes and test for regressions in the C++ emulator. Chocolate Brownie is the target for stable builds.
 
 [Stable-target branch →](https://github.com/KRISHBHADWAL/Sonic_Switch_2_Windows/tree/chocolate-brownie) · [Experimental branch →](https://github.com/KRISHBHADWAL/Sonic_Switch_2_Windows/tree/sonic-switch-2) · [Windows CI →](https://github.com/KRISHBHADWAL/Sonic_Switch_2_Windows/actions)
 
-Initial Windows compilation and automated regression tests are documented as passing. Gameplay and performance remain unvalidated; no stable release is claimed. Full credit to Lichii, Eglantine, Eden, yuzu, Sudachi and their contributors.
+Gameplay compatibility and performance still need validation. Credit goes to Lichii, Eglantine, Eden, yuzu, Sudachi and their contributors.
 
-## 🧩 More from my workshop
+## More projects
 
 | Project | What it explores |
 | :--- | :--- |
@@ -85,7 +97,7 @@ Initial Windows compilation and automated regression tests are documented as pas
 | [Banking System Simulator](https://github.com/KRISHBHADWAL/Banking-System-Sim) | Django banking concept with transaction history, account types and scheduled interest calculations. |
 | [Railway Manager](https://github.com/KRISHBHADWAL/Railway_Manager) | C++ object-oriented railway scheduling and ticket management project. |
 
-## 🛠️ Technical toolkit
+## Technical toolkit
 
 | Domain | Tools and concepts |
 | :--- | :--- |
@@ -95,7 +107,7 @@ Initial Windows compilation and automated regression tests are documented as pas
 | **Systems & tooling** | Linux, Windows, Android, Git, GitHub Actions, FFmpeg |
 | **Cloud & data** | AWS, Google Cloud, SQL, data annotation and quality assurance |
 
-## 🎓 Experience & milestones
+## Experience and milestones
 
 - **Vir Innovations** — Data annotation, dataset structuring and quality assurance.
 - **MIET** — Software project internship on Immerse.vr and webmaster for the Teaching Learning Centre.
@@ -116,6 +128,6 @@ Initial Windows compilation and automated regression tests are documented as pas
 ---
 
 <p align="center">
-  <strong>Curiosity drives the work. Evidence drives the decisions.</strong><br>
+  <a href="#github-activity">Back to activity ↑</a><br>
   <sub>Здравей! · Learning Bulgarian, one word at a time.</sub>
 </p>
